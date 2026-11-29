@@ -288,6 +288,14 @@ p { max-width: var(--measure); }
 .page .summary { font-size: 1.25rem; line-height: 1.45; }
 .faq dt { font-weight: 700; margin-top: 1.5rem; }
 .faq dd { margin: 0.35rem 0 0; max-width: var(--measure); }
+.page code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.88em; background: var(--paper-2); border-radius: 4px; padding: 0.1em 0.35em; overflow-wrap: anywhere; }
+.links { max-width: var(--measure); margin: 1.25rem 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.6rem 1.25rem; }
+.links dt { margin: 0; }
+.links dd { margin: 0; }
+@media (max-width: 600px) {
+  .links { grid-template-columns: 1fr; gap: 0.15rem; }
+  .links dd { margin-bottom: 0.75rem; }
+}
 .note { border-left: 4px solid var(--teal); padding: 0.25rem 0 0.25rem 1rem; color: var(--ink-2); }
 
 /* ---------- Small screens ---------- */
@@ -303,3 +311,10 @@ p { max-width: var(--measure); }
   .site-nav .nav-optional { display: none; }
   .demo { padding: 1.25rem; }
 }
+
+/* ---------- More ways to keep track ---------- */
+
+.features { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 0 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.features li { padding: 1.1rem 0; border-top: 1px solid var(--line); }
+.features li b { display: block; font-weight: 750; font-stretch: 88%; font-size: 1.15rem; margin-bottom: 0.2rem; }
+.features li span { color: var(--ink-2); }

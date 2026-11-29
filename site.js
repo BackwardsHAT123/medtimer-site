@@ -12,7 +12,6 @@
     let takenAt = null;
     let timer = null;
 
-    const pad = (n) => String(n).padStart(2, "0");
     const clock = (d) => d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 
     function render() {
@@ -29,8 +28,10 @@
       card.dataset.state = "waiting";
       // Ring fills up as the next dose gets closer, like the app.
       fill.style.strokeDashoffset = String((left / INTERVAL) * 100);
-      time.textContent = `${Math.floor(s / 3600)}h ${pad(Math.floor((s % 3600) / 60))}m ${pad(s % 60)}s`;
-      sub.textContent = `Next dose at ${clock(new Date(takenAt + INTERVAL))}`;
+      // Like the app's default: the clock time of the next dose, with time left underneath.
+      const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60);
+      time.textContent = clock(new Date(takenAt + INTERVAL));
+      sub.textContent = `Next dose, in ${h ? `${h} hr ` : ""}${m} min`;
     }
 
     take.addEventListener("click", () => {
