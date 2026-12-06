@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Med Timer: a dose countdown for short courses of medicine</title>
-<meta name="description" content="Tap Take and Med Timer counts down to your next dose, then reminds you when it's due. Made for short courses of medicine, like recovering from surgery. iPhone and iPad.">
+<meta name="description" content="Tap Take and Med Timer counts down to your next dose, then reminds you when it's due. Made for short courses of medicine, like recovering from surgery or the flu. iPhone and iPad.">
 <link rel="canonical" href="https://medtimer.app/">
 <meta name="theme-color" content="#f2f7f6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#08262e" media="(prefers-color-scheme: dark)">
@@ -39,7 +39,7 @@
   <div class="wrap">
     <div>
       <h1 class="display">Your next dose, counted down.</h1>
-      <p class="lede">Recovering from surgery, or halfway through a course of antibiotics? Tap Take when you take a dose. Med Timer shows how long until the next one, and reminds you when it's due.</p>
+      <p class="lede">Recovering from surgery, halfway through a course of antibiotics, or looking after a child with the flu? Tap Take when you take a dose. Med Timer shows how long until the next one, and reminds you when it's due.</p>
       <div class="get">
         <a href="https://apps.apple.com/app/id6838907427"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
         <small>iPhone and iPad · $1.99, no subscription</small>
@@ -49,7 +49,7 @@
     <div class="demo" data-state="due" aria-label="Try it: a working Med Timer card">
       <div class="demo-top">
         <div>
-          <div class="demo-name">Ibuprofen (Advil)</div>
+          <div class="demo-name">Advil (Ibuprofen)</div>
           <div class="demo-dose">600 mg, every 6 hours</div>
         </div>
       </div>
@@ -104,7 +104,7 @@
   <div class="wrap">
     <div class="phone-col">
       <div class="phone">
-        <video id="walk-video" src="assets/walkthrough.mp4" poster="assets/walkthrough-poster.jpg" muted loop playsinline preload="metadata" width="540" height="1174" aria-label="Recording of Med Timer's welcome walkthrough: adding Ibuprofen, tapping Take, and the reminder"></video>
+        <video id="walk-video" src="assets/walkthrough.mp4" poster="assets/walkthrough-poster.jpg" muted loop playsinline preload="metadata" width="540" height="1174" aria-label="Recording of Med Timer's welcome walkthrough: adding a medicine, tapping Take, the reminder, and every dose on a timeline and calendar"></video>
       </div>
     </div>
     <div>
@@ -127,12 +127,28 @@
     </div>
     <div class="strip" tabindex="0" aria-label="App screenshots">
       <figure>
-        <div class="phone"><img src="assets/shots/today.jpg" alt="Today screen: four medicines, each showing when its next dose is due, with a Take button" loading="lazy" width="720" height="1564"></div>
-        <figcaption><b>Never lose track of your next dose</b><span>See when each dose is next due. The one that's due sits at the top.</span></figcaption>
+        <div class="phone"><img src="assets/shots/today.jpg" alt="Today screen: today's doses on a timeline, then a card for each medicine showing when its next dose is due, with a Take button" loading="lazy" width="720" height="1564"></div>
+        <figcaption><b>Never lose track of your next dose</b><span>Your whole day at a glance, and when each dose is next.</span></figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="assets/shots/alert.jpg" alt="A reminder reading Time for Ibuprofen (Advil), with Mark as Taken, Snooze and Later" loading="lazy" width="720" height="1564"></div>
+        <div class="phone"><img src="assets/shots/alert.jpg" alt="A reminder reading Time for Advil (Ibuprofen), with Mark as Taken, Snooze and Later" loading="lazy" width="720" height="1564"></div>
         <figcaption><b>A reminder when it's time</b><span>Mark it taken, snooze it, or say you'll take it later.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/shots/people.jpg" alt="Today screen with Emma's medicines listed under her name, below your own" loading="lazy" width="720" height="1564"></div>
+        <figcaption><b>Looking after someone else too?</b><span>Keep their doses alongside yours. Reminders say whose dose it is.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/shots/timeline.jpg" alt="A day's timeline: each medicine's doses as dots from midnight to midnight, taken and still to come" loading="lazy" width="720" height="1564"></div>
+        <figcaption><b>Every dose on a timeline</b><span>Taken and still to come, hour by hour. Switch to the week.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/shots/detail.jpg" alt="Medication screen with a large ring showing the time of the next dose" loading="lazy" width="720" height="1564"></div>
+        <figcaption><b>See exactly when you can take more</b><span>One tap to log a dose, plus every dose you've logged.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/shots/calendar.jpg" alt="A month calendar with a dot for each dose: taken, missed or still to come" loading="lazy" width="720" height="1564"></div>
+        <figcaption><b>Every dose on a calendar</b><span>Taken, missed and still to come, at a glance. Tap a day for the times.</span></figcaption>
       </figure>
       <figure>
         <div class="phone"><img src="assets/shots/editorLength.jpg" alt="Adding a medicine: For how long? set to 7 days, with the start and last day worked out" loading="lazy" width="720" height="1564"></div>
@@ -143,20 +159,8 @@
         <figcaption><b>Taking it with meals?</b><span>Reminders at your breakfast, lunch and dinner times.</span></figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="assets/shots/detail.jpg" alt="Medication screen with a large ring showing the time of the next dose" loading="lazy" width="720" height="1564"></div>
-        <figcaption><b>See exactly when you can take more</b><span>Plus every dose you've logged.</span></figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><img src="assets/shots/calendar.jpg" alt="A month calendar with a dot for each dose: taken, missed or still to come" loading="lazy" width="720" height="1564"></div>
-        <figcaption><b>Every dose on a calendar</b><span>Taken, missed and still to come, at a glance. Tap a day for the times.</span></figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><img src="assets/shots/editor.jpg" alt="Adding a medicine: 400 mg, 2 tablets each time" loading="lazy" width="720" height="1564"></div>
-        <figcaption><b>Two tablets each time? One tap.</b><span>Pick the amount, then how many.</span></figcaption>
-      </figure>
-      <figure>
         <div class="phone"><img src="assets/shots/search.jpg" alt="Search list of common medicines with brand names" loading="lazy" width="720" height="1564"></div>
-        <figcaption><b>60+ common medicines built in</b><span>Pain relief, antibiotics, anti-nausea, eye drops and more.</span></figcaption>
+        <figcaption><b>60+ common medicines built in</b><span>Brand names like Tamiflu or Advil, or add your own.</span></figcaption>
       </figure>
       <figure>
         <div class="phone"><img src="assets/shots/history.jpg" alt="History screen with a dose calendar, doses listed by day, and a Share button" loading="lazy" width="720" height="1564"></div>
@@ -170,12 +174,12 @@
   <div class="wrap">
     <h2>More ways to keep track.</h2>
     <ul class="features">
-      <li><b>A calendar of every dose</b><span>A dot for each dose in the medicine's colour: taken, missed, or still to come. Tap a day to see the times.</span></li>
-      <li><b>On your Lock Screen</b><span>A widget and a live countdown show your next dose without opening the app.</span></li>
+      <li><b>Medicine for others too</b><span>Timing doses for a child, partner or parent? Each person gets their own list, and reminders say whose dose it is.</span></li>
+      <li><b>Every dose at a glance</b><span>A calendar and a day-by-day timeline show each dose as taken, missed or still to come.</span></li>
+      <li><b>Lock Screen and Home Screen</b><span>A widget and a live countdown show your next dose. Long-press the icon to take it, or use Shortcuts and <a href="support.html#links">medtimer:// links</a>.</span></li>
       <li><b>Ask Siri</b><span>Say “I took my ibuprofen in Med Timer”, or ask “When's my next dose in Med Timer?”</span></li>
       <li><b>iPhone and iPad together</b><span>Your medicines and doses stay in step through your own iCloud. Choose which device reminds you.</span></li>
       <li><b>Easy to read</b><span>Big buttons, one question per screen, and it works with the largest text sizes.</span></li>
-      <li><b>Take from the Home Screen</b><span>Long-press the icon to take your next dose, or use Shortcuts and <a href="support.html#links">medtimer:// links</a>.</span></li>
     </ul>
   </div>
 </section>

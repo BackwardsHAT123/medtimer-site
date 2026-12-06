@@ -42,7 +42,7 @@
       takenAt = Date.now();
       undo.hidden = false;
       take.textContent = "Taken";
-      note.textContent = `Ibuprofen taken at ${clock(new Date(takenAt))}. The app would remind you in 6 hours.`;
+      note.textContent = `Advil taken at ${clock(new Date(takenAt))}. The app would remind you in 6 hours.`;
       render();
       timer = setInterval(render, 1000);
     });
