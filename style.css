@@ -250,6 +250,8 @@ p { max-width: var(--measure); }
 .strip figure { margin: 0; scroll-snap-align: start; }
 .strip .phone { width: 100%; padding: 7px; border-radius: 36px; box-shadow: none; }
 .strip .phone > * { border-radius: 30px; }
+.watches { aspect-ratio: 254 / 536; display: grid; align-content: center; justify-items: center; gap: 1.5rem; }
+.watches img { width: 82%; height: auto; border-radius: 24%/20%; border: 9px solid var(--phone); background: #000; }
 .strip figcaption { margin-top: 1rem; font-size: 0.95rem; }
 .strip figcaption b { display: block; font-weight: 750; font-stretch: 88%; font-size: 1.05rem; }
 .strip figcaption span { color: var(--ink-2); }
